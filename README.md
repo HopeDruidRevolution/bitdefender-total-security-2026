@@ -6,7 +6,7 @@
 It combines real-time malware detection, ransomware protection, a firewall, scam blocking and additional privacy tools such as a password manager. Suitable for users who want broad protection across several devices from one solution.
 
 ---
-[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](#)
+[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](../../releases/latest)
 
 ### Key Features
 
